@@ -2,5 +2,5 @@
 
 Hola mundo
 
-### para mas informacion [Escribame aqui](Install)
+### para mas informacion [Escribame aqui](Instalaciones)
 
